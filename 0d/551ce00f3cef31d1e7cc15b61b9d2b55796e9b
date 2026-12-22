@@ -1,0 +1,23 @@
+composer.json
+  s_9c1e14043d3c45::t_d2b88c9cca8684 6
+src/Adapter/ResponseException.php
+  s_9c1e14043d3c45::t_f3d8d19ac31513 23-25
+tests/Adapter/ResponseExceptionTest.php
+  s_9c1e14043d3c45::t_6cc0a95c4a5d37 28,41,53,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0d551ce00f3cef31d1e7cc15b61b9d2b55796e9b",
+  "prompts": {},
+  "sessions": {
+    "s_9c1e14043d3c45": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "31c8b494-3a23-4563-a7ef-71a9e730e53b",
+        "model": "unknown"
+      },
+      "human_author": "humancopy <147451+humancopy@users.noreply.github.com>"
+    }
+  }
+}
